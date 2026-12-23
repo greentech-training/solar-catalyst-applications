@@ -178,7 +178,7 @@ const Home = () => {
           <span className="hidden sm:inline text-muted-foreground/40">|</span>
           <span className="text-foreground font-semibold"> Three week program </span>
           <span className="text-muted-foreground/60">|</span>
-          <span className="text-foreground font-semibold"> Date: April 2027 </span>
+          <span className="text-foreground font-semibold"> Date: July 2027 </span>
         </div>
 
         <h3 className="text-2xl md:text-3xl font-bold text-foreground leading-tight">
@@ -368,7 +368,7 @@ const Home = () => {
             {content.finalCTA?.title || ""}
           </h2>
           <p className="text-xl mb-10 opacity-95 max-w-2xl mx-auto whitespace-pre-line">
-            {content.finalCTA?.subtitle || "Apply for the free 4 week Berlin and Bremerhaven pilot programs today. Expected start: April 2027"}
+            {content.finalCTA?.subtitle || "Apply for the free 4 week Berlin and Bremerhaven pilot programs today. Expected start: July 2027"}
           </p>
           <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-4">
                 <Link to="/apply" className="w-full sm:w-auto">
